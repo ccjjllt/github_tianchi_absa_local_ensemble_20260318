@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Training artifacts
+outputs/models/
+outputs/checkpoints/
+
+# Logs
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

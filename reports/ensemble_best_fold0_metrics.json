@@ -1,0 +1,24 @@
+{
+  "fold": 0,
+  "models": [
+    "macbert_s42",
+    "fold0"
+  ],
+  "weights": [
+    1.0,
+    0.6
+  ],
+  "score_key": "score_max",
+  "opinion_dedup": true,
+  "best_params": {
+    "pair_none_threshold": 0.74,
+    "keep_topk_per_review": 6
+  },
+  "precision": 0.7700810611643331,
+  "recall": 0.7952815829528158,
+  "f1": 0.7824784724822164,
+  "pred_count": 1357,
+  "gold_count": 1314,
+  "hit_count": 1045,
+  "pred_path": "outputs\\oof\\ensemble_best_fold0_pred.csv"
+}
